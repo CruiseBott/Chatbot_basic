@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acme Corp | Future Tech</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="hero-section">
+        <h1>Acme Corp.</h1>
+        <p>Building the future of artificial intelligence, one widget at a time.</p>
+        <div style="margin-top: 30px;">
+            <button style="padding: 12px 24px; background: white; color: #6366f1; border: none; border-radius: 6px; font-weight: bold; cursor: pointer;">Get Started</button>
+            <button style="padding: 12px 24px; background: transparent; border: 1px solid white; color: white; border-radius: 6px; margin-left: 10px; cursor: pointer;">Learn More</button>
+        </div>
+    </div>
+
+    <div id="chat-widget-container">
+        <button id="chat-toggle-btn">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </button>
+
+        <div id="chat-window" class="hidden">
+            <div class="chat-header">
+                <div class="header-info">
+                    <span class="bot-avatar">🤖</span>
+                    <div>
+                        <h3>Assistant</h3>
+                        <div style="display: flex; align-items: center; gap: 4px;">
+                            <span class="status-dot"></span> 
+                            <small>Online</small>
+                        </div>
+                    </div>
+                </div>
+                <button id="chat-close-btn">&times;</button>
+            </div>
+
+            <div id="chat-messages">
+                <div class="message bot-message">
+                    Hi! 👋 I'm the Acme Assistant. Before we start, may I have your name?
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Type a message...">
+                <button id="chat-send-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    <script src="static/script.js"></script>
+</body>
+</html>
