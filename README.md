@@ -65,7 +65,6 @@ http://127.0.0.1:5000/
 
 📂 Project Structure
 ```markdown
-```plaintext
 /chatbot-widget
     ├── app.py           # Flask entry point & Logic (API + Static Serving)
     ├── index.html       # The "Host" landing page demonstration
@@ -74,7 +73,6 @@ http://127.0.0.1:5000/
         └── script.js    # Frontend logic, state machine, and DOM manipulation
 ```
 
-```
 
 🧠 Design Decisions (Why I built it this way)
 1. Vanilla JavaScript over Frameworks: For a "Widget" that needs to live on someone else's website, footprint matters. Using React or Angular would require the host site to download a heavy bundle. Vanilla JS ensures the widget is <15kb and loads instantly.
